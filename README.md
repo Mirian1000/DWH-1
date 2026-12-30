@@ -2,7 +2,7 @@
 
 🚀 Welcome to the Data Warehouse and Analytics Project repository! 
 
-This portfolio project walks through an end-to-end data engineering and analytics workflow—from designing and building a data warehouse with SQL server to turning raw data into meaningful business insights—following modern industry best practices.
+This portfolio project walks through an end-to-end data engineering and analytics workflow from designing and building a data warehouse with SQL server to turning raw data into meaningful business insights following modern industry best practices.
 
 PART A - 
 🚀 Project Requirements
